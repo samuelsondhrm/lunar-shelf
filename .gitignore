@@ -1,5 +1,4 @@
-data/*
-!data/.gitkeep
+data/cache
 
 # Dependency directory
 node_modules/

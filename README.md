@@ -1,5 +1,12 @@
 # LunarShelf: An e-Library for Everyone
-*Tugas Besar 2 — Aljabar Linier dan Geometri (IF2123)*
+
+A digital library where you can find books by the meaning of a text or by the look of a cover.
+
+<p align="center">
+  <img src="docs/preview.gif" alt="A text file about a whale hunt is uploaded, similar books are found, and the Moby-Dick page is opened" width="860">
+</p>
+
+*Tugas Besar 2 — Aljabar Linier dan Geometri (IF2123), ITB*
 
 LunarShelf is a modern digital library platform that combines semantic text search (LSA) and visual cover similarity (PCA) to deliver an intelligent, fast, and intuitive book discovery experience.  
 Built with a Go backend and a React + Vite frontend, LunarShelf leverages linear algebra concepts such as SVD, eigen decomposition, PCA, and TF-IDF–based LSA to power its recommendation and search engine.
@@ -10,10 +17,9 @@ LunarShelf implements the full specification of the IF2123 Linear Algebra & Geom
 
 ### ✔ Features
 - Paginated browsing of all books in the dataset  
-- Exact title search  
-- Keyword search (temporary string-matching; upgraded to LSA in final version)  
+- Title search  
 - Visual search using PCA on book cover images  
-- Semantic similarity search using LSA (SVD-based dimensionality reduction)  
+- Semantic search with LSA: upload a `.txt` file to find books with similar content  
 - Book detail page with full content viewer  
 - Book recommendation based on reduced semantic vectors  
 - Image preprocessing (resize, grayscale, flattening)  
@@ -36,8 +42,8 @@ Ensure you have:
 
 ### 2. Clone Repository
 ```bash
-git clone https://github.com/IRK-23/algeo2-boelangoesonk.git
-cd algeo2-boelangoesonk
+git clone https://github.com/samuelsondhrm/lunar-shelf.git
+cd lunar-shelf
 ```
 
 ### 3. Start the Application
@@ -66,7 +72,7 @@ docker-compose down
 ## 🧱 Project Structure
 
 ```
-algeo2-boelangoesonk
+lunar-shelf
 |-- docs/                      # Final report and documentation
 |-- src/
 |   |-- backend/               # Go backend (Gin), SVD/PCA/LSA engine

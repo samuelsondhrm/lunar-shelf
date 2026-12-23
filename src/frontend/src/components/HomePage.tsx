@@ -246,7 +246,7 @@ export function HomePage() {
                 type="text"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search by title, content, or upload a .txt file..."
+                placeholder="Search by title, or attach a .txt file or image..."
                 className="w-full bg-transparent outline-none text-white h-10 placeholder:text-white/30 font-sans"
                 />
             </form>
